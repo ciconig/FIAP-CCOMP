@@ -1,0 +1,374 @@
+ocorrencia_id,ativo_id,data,tipo,descricao,duracao_h
+OC-0001,CFTV-004,2025-12-07,falha,imagem degradada (lente suja ou fora de foco),27.0
+OC-0002,CFTV-004,2025-12-08,manutencao_corretiva,reparo após falha,27.0
+OC-0003,CBX-001,2025-12-13,inspecao,desgaste observado,1.0
+OC-0004,PMV-003,2025-12-13,falha,falha de comunicação com o CCO,6.0
+OC-0005,PMV-003,2025-12-13,manutencao_corretiva,reparo após falha,6.0
+OC-0006,PMV-002,2025-12-14,falha,módulos de LED apagados,27.5
+OC-0007,SAT-002,2025-12-14,inspecao,reparo recomendado,1.0
+OC-0008,PMV-002,2025-12-15,manutencao_corretiva,reparo após falha,27.5
+OC-0009,CBX-002,2025-12-18,falha,sem tom de chamada,11.5
+OC-0010,CBX-002,2025-12-18,manutencao_corretiva,reparo após falha,11.5
+OC-0011,CFTV-004,2025-12-19,falha,falha de comunicação com o CCO,11.0
+OC-0012,CFTV-004,2025-12-19,manutencao_corretiva,reparo após falha,11.0
+OC-0013,CFTV-002,2025-12-21,falha,falha de comunicação com o CCO,4.0
+OC-0014,CFTV-002,2025-12-21,manutencao_corretiva,reparo após falha,4.0
+OC-0015,PMV-002,2025-12-23,falha,módulos de LED apagados,14.5
+OC-0016,PMV-002,2025-12-23,manutencao_corretiva,reparo após falha,14.5
+OC-0017,CFTV-003,2025-12-24,falha,perda do sinal de vídeo,3.5
+OC-0018,CFTV-003,2025-12-24,manutencao_corretiva,reparo após falha,3.5
+OC-0019,PMV-002,2025-12-26,falha,módulos de LED apagados,18.5
+OC-0020,PMV-002,2025-12-26,manutencao_corretiva,reparo após falha,18.5
+OC-0021,PMV-003,2025-12-27,inspecao,sem anomalias,1.0
+OC-0022,CBX-002,2026-01-02,falha,botão de emergência não responde,26.0
+OC-0023,CBX-002,2026-01-03,manutencao_corretiva,reparo após falha,26.0
+OC-0024,PMV-001,2026-01-03,manutencao_preventiva,revisão programada,2.0
+OC-0025,CBX-002,2026-01-04,falha,sem tom de chamada,22.5
+OC-0026,CBX-002,2026-01-04,manutencao_corretiva,reparo após falha,22.5
+OC-0027,SAT-001,2026-01-04,manutencao_preventiva,revisão programada,2.0
+OC-0028,CBX-003,2026-01-07,inspecao,sem anomalias,1.0
+OC-0029,CFTV-003,2026-01-10,inspecao,sem anomalias,1.0
+OC-0030,SCA-002,2026-01-10,inspecao,reparo recomendado,1.0
+OC-0031,CFTV-003,2026-01-14,manutencao_preventiva,revisão programada,2.0
+OC-0032,PMV-001,2026-01-14,inspecao,sem anomalias,1.0
+OC-0033,SCA-001,2026-01-16,inspecao,sem anomalias,1.0
+OC-0034,PMV-001,2026-01-19,falha,módulos de LED apagados,2.5
+OC-0035,PMV-001,2026-01-19,manutencao_corretiva,reparo após falha,2.5
+OC-0036,CFTV-001,2026-01-20,inspecao,sem anomalias,1.0
+OC-0037,CFTV-004,2026-01-20,falha,falha de comunicação com o CCO,25.0
+OC-0038,PMV-002,2026-01-20,falha,mensagem não atualiza,21.0
+OC-0039,PMV-002,2026-01-20,manutencao_corretiva,reparo após falha,21.0
+OC-0040,CFTV-004,2026-01-21,manutencao_corretiva,reparo após falha,25.0
+OC-0041,CBX-001,2026-01-22,falha,bateria com carga baixa,3.5
+OC-0042,CBX-001,2026-01-22,manutencao_corretiva,reparo após falha,3.5
+OC-0043,PMV-002,2026-01-22,falha,mensagem não atualiza,18.0
+OC-0044,PMV-002,2026-01-22,manutencao_corretiva,reparo após falha,18.0
+OC-0045,SCA-003,2026-01-25,manutencao_preventiva,revisão programada,2.0
+OC-0046,CFTV-005,2026-01-26,inspecao,sem anomalias,1.0
+OC-0047,CBX-002,2026-01-27,falha,bateria com carga baixa,25.0
+OC-0048,SAT-003,2026-01-27,inspecao,sem anomalias,1.0
+OC-0049,SCA-001,2026-01-27,manutencao_preventiva,revisão programada,2.0
+OC-0050,CBX-002,2026-01-28,falha,bateria com carga baixa,29.0
+OC-0051,CBX-002,2026-01-28,manutencao_corretiva,reparo após falha,25.0
+OC-0052,CBX-002,2026-01-29,manutencao_corretiva,reparo após falha,29.0
+OC-0053,CBX-002,2026-01-30,falha,painel solar sem geração,31.0
+OC-0054,PMV-002,2026-01-30,falha,módulos de LED apagados,32.0
+OC-0055,CBX-002,2026-01-31,manutencao_corretiva,reparo após falha,31.0
+OC-0056,PMV-002,2026-01-31,manutencao_corretiva,reparo após falha,32.0
+OC-0057,CBX-003,2026-02-01,manutencao_preventiva,revisão programada,2.0
+OC-0058,PMV-002,2026-02-01,falha,módulos de LED apagados,16.5
+OC-0059,PMV-002,2026-02-01,manutencao_corretiva,reparo após falha,16.5
+OC-0060,PMV-004,2026-02-02,manutencao_preventiva,revisão programada,2.0
+OC-0061,CFTV-005,2026-02-04,manutencao_preventiva,revisão programada,2.0
+OC-0062,SCA-003,2026-02-04,inspecao,sem anomalias,1.0
+OC-0063,SAT-001,2026-02-08,inspecao,sem anomalias,1.0
+OC-0064,CBX-002,2026-02-09,inspecao,substituição recomendada,1.0
+OC-0065,CFTV-004,2026-02-12,inspecao,reparo recomendado,1.0
+OC-0066,PMV-002,2026-02-13,falha,falha na fonte de alimentação,19.0
+OC-0067,PMV-002,2026-02-13,manutencao_corretiva,reparo após falha,19.0
+OC-0068,SAT-002,2026-02-17,falha,falha de comunicação com o CCO,5.5
+OC-0069,SAT-002,2026-02-17,manutencao_corretiva,reparo após falha,5.5
+OC-0070,CBX-002,2026-02-19,falha,bateria com carga baixa,27.0
+OC-0071,CBX-002,2026-02-20,manutencao_corretiva,reparo após falha,27.0
+OC-0072,CFTV-002,2026-02-20,inspecao,reparo recomendado,1.0
+OC-0073,PMV-004,2026-02-21,inspecao,sem anomalias,1.0
+OC-0074,PMV-002,2026-02-22,inspecao,reparo recomendado,1.0
+OC-0075,PMV-002,2026-02-25,falha,falha na fonte de alimentação,19.5
+OC-0076,PMV-002,2026-02-25,manutencao_corretiva,reparo após falha,19.5
+OC-0077,SCA-003,2026-03-03,falha,falha no registrador de dados,2.5
+OC-0078,SCA-003,2026-03-03,manutencao_corretiva,reparo após falha,2.5
+OC-0079,CBX-002,2026-03-06,falha,botão de emergência não responde,33.0
+OC-0080,SAT-002,2026-03-06,inspecao,desgaste observado,1.0
+OC-0081,CBX-002,2026-03-07,manutencao_corretiva,reparo após falha,33.0
+OC-0082,CFTV-002,2026-03-07,falha,falha de comunicação com o CCO,8.5
+OC-0083,CFTV-002,2026-03-07,manutencao_corretiva,reparo após falha,8.5
+OC-0084,PMV-003,2026-03-10,falha,falha de comunicação com o CCO,4.5
+OC-0085,PMV-003,2026-03-10,manutencao_corretiva,reparo após falha,4.5
+OC-0086,SCA-003,2026-03-16,falha,falha no registrador de dados,2.5
+OC-0087,SCA-003,2026-03-16,manutencao_corretiva,reparo após falha,2.5
+OC-0088,SCA-002,2026-03-17,falha,anemômetro travado,4.5
+OC-0089,SCA-002,2026-03-17,manutencao_corretiva,reparo após falha,4.5
+OC-0090,CFTV-004,2026-03-18,falha,falha de comunicação com o CCO,21.0
+OC-0091,CFTV-004,2026-03-18,manutencao_corretiva,reparo após falha,21.0
+OC-0092,SAT-002,2026-03-20,manutencao_preventiva,revisão programada,2.0
+OC-0093,SCA-002,2026-03-20,manutencao_preventiva,revisão programada,2.0
+OC-0094,SAT-002,2026-03-22,falha,falha de comunicação com o CCO,3.5
+OC-0095,SAT-002,2026-03-22,manutencao_corretiva,reparo após falha,3.5
+OC-0096,CBX-002,2026-03-25,falha,bateria com carga baixa,29.0
+OC-0097,PMV-002,2026-03-25,falha,mensagem não atualiza,34.5
+OC-0098,CBX-002,2026-03-26,manutencao_corretiva,reparo após falha,29.0
+OC-0099,PMV-002,2026-03-26,manutencao_corretiva,reparo após falha,34.5
+OC-0100,PMV-003,2026-03-27,inspecao,reparo recomendado,1.0
+OC-0101,CFTV-002,2026-03-29,falha,perda do sinal de vídeo,6.5
+OC-0102,CFTV-002,2026-03-29,manutencao_corretiva,reparo após falha,6.5
+OC-0103,CBX-001,2026-03-30,inspecao,sem anomalias,1.0
+OC-0104,PMV-002,2026-03-30,falha,mensagem não atualiza,22.0
+OC-0105,PMV-002,2026-03-30,manutencao_corretiva,reparo após falha,22.0
+OC-0106,CFTV-004,2026-04-01,falha,imagem degradada (lente suja ou fora de foco),28.5
+OC-0107,CFTV-004,2026-04-02,manutencao_corretiva,reparo após falha,28.5
+OC-0108,CFTV-005,2026-04-02,inspecao,sem anomalias,1.0
+OC-0109,CFTV-003,2026-04-04,inspecao,sem anomalias,1.0
+OC-0110,CBX-002,2026-04-05,falha,sem tom de chamada,40.5
+OC-0111,PMV-002,2026-04-05,falha,falha na fonte de alimentação,25.5
+OC-0112,CBX-002,2026-04-06,manutencao_corretiva,reparo após falha,40.5
+OC-0113,PMV-002,2026-04-06,manutencao_corretiva,reparo após falha,25.5
+OC-0114,SCA-001,2026-04-07,inspecao,sem anomalias,1.0
+OC-0115,CBX-001,2026-04-10,manutencao_preventiva,revisão programada,2.0
+OC-0116,PMV-003,2026-04-10,falha,módulos de LED apagados,5.0
+OC-0117,PMV-003,2026-04-10,manutencao_corretiva,reparo após falha,5.0
+OC-0118,CFTV-002,2026-04-11,manutencao_preventiva,revisão programada,2.0
+OC-0119,CFTV-001,2026-04-12,manutencao_preventiva,revisão programada,2.0
+OC-0120,PMV-001,2026-04-12,inspecao,sem anomalias,1.0
+OC-0121,PMV-003,2026-04-12,manutencao_preventiva,revisão programada,2.0
+OC-0122,SCA-002,2026-04-13,falha,sensor de visibilidade sujo,5.0
+OC-0123,SCA-002,2026-04-13,manutencao_corretiva,reparo após falha,5.0
+OC-0124,CBX-002,2026-04-20,falha,botão de emergência não responde,37.0
+OC-0125,CBX-002,2026-04-21,manutencao_corretiva,reparo após falha,37.0
+OC-0126,CFTV-004,2026-04-22,falha,perda do sinal de vídeo,25.0
+OC-0127,CBX-001,2026-04-23,falha,bateria com carga baixa,11.0
+OC-0128,CBX-001,2026-04-23,manutencao_corretiva,reparo após falha,11.0
+OC-0129,CBX-003,2026-04-23,inspecao,sem anomalias,1.0
+OC-0130,CFTV-004,2026-04-23,manutencao_corretiva,reparo após falha,25.0
+OC-0131,SAT-003,2026-04-23,inspecao,sem anomalias,1.0
+OC-0132,SCA-002,2026-04-26,falha,sensor de visibilidade sujo,6.5
+OC-0133,SCA-002,2026-04-26,manutencao_corretiva,reparo após falha,6.5
+OC-0134,SCA-002,2026-04-27,inspecao,sem anomalias,1.0
+OC-0135,CFTV-001,2026-04-30,inspecao,sem anomalias,1.0
+OC-0136,SAT-003,2026-05-01,manutencao_preventiva,revisão programada,2.0
+OC-0137,SCA-002,2026-05-06,falha,falha no registrador de dados,7.5
+OC-0138,SCA-002,2026-05-06,manutencao_corretiva,reparo após falha,7.5
+OC-0139,CFTV-004,2026-05-07,falha,imagem degradada (lente suja ou fora de foco),37.5
+OC-0140,CFTV-004,2026-05-08,manutencao_corretiva,reparo após falha,37.5
+OC-0141,CBX-001,2026-05-14,falha,sem tom de chamada,11.5
+OC-0142,CBX-001,2026-05-14,manutencao_corretiva,reparo após falha,11.5
+OC-0143,PMV-003,2026-05-15,falha,módulos de LED apagados,7.5
+OC-0144,PMV-003,2026-05-15,manutencao_corretiva,reparo após falha,7.5
+OC-0145,CFTV-002,2026-05-18,inspecao,desgaste observado,1.0
+OC-0146,PMV-002,2026-05-18,falha,falha de comunicação com o CCO,16.5
+OC-0147,PMV-002,2026-05-18,manutencao_corretiva,reparo após falha,16.5
+OC-0148,SCA-002,2026-05-18,falha,sensor de chuva sem leitura,6.5
+OC-0149,SCA-002,2026-05-18,manutencao_corretiva,reparo após falha,6.5
+OC-0150,SAT-001,2026-05-19,inspecao,sem anomalias,1.0
+OC-0151,CFTV-004,2026-05-20,falha,perda do sinal de vídeo,33.0
+OC-0152,CFTV-004,2026-05-21,manutencao_corretiva,reparo após falha,33.0
+OC-0153,CFTV-004,2026-05-22,inspecao,substituição recomendada,1.0
+OC-0154,PMV-004,2026-05-24,inspecao,sem anomalias,1.0
+OC-0155,CBX-002,2026-05-25,inspecao,reparo recomendado,1.0
+OC-0156,SCA-003,2026-05-30,inspecao,sem anomalias,1.0
+OC-0157,PMV-002,2026-05-31,inspecao,substituição recomendada,1.0
+OC-0158,CBX-001,2026-06-03,inspecao,desgaste observado,1.0
+OC-0159,PMV-002,2026-06-10,falha,módulos de LED apagados,39.0
+OC-0160,CFTV-004,2026-06-11,falha,perda do sinal de vídeo,41.5
+OC-0161,PMV-002,2026-06-11,manutencao_corretiva,reparo após falha,39.0
+OC-0162,SAT-002,2026-06-11,falha,contagem de veículos inconsistente,6.0
+OC-0163,SAT-002,2026-06-11,manutencao_corretiva,reparo após falha,6.0
+OC-0164,CFTV-002,2026-06-12,falha,perda do sinal de vídeo,11.0
+OC-0165,CFTV-002,2026-06-12,manutencao_corretiva,reparo após falha,11.0
+OC-0166,CFTV-004,2026-06-12,manutencao_corretiva,reparo após falha,41.5
+OC-0167,CBX-002,2026-06-17,falha,bateria com carga baixa,16.0
+OC-0168,CBX-002,2026-06-17,manutencao_corretiva,reparo após falha,16.0
+OC-0169,CFTV-004,2026-06-21,falha,perda do sinal de vídeo,30.5
+OC-0170,PMV-003,2026-06-21,inspecao,desgaste observado,1.0
+OC-0171,SAT-002,2026-06-21,falha,falha de comunicação com o CCO,7.5
+OC-0172,SAT-002,2026-06-21,manutencao_corretiva,reparo após falha,7.5
+OC-0173,CFTV-004,2026-06-22,manutencao_corretiva,reparo após falha,30.5
+OC-0174,CBX-002,2026-06-25,falha,sem tom de chamada,44.5
+OC-0175,CBX-001,2026-06-26,falha,botão de emergência não responde,5.5
+OC-0176,CBX-001,2026-06-26,manutencao_corretiva,reparo após falha,5.5
+OC-0177,CBX-002,2026-06-26,manutencao_corretiva,reparo após falha,44.5
+OC-0178,PMV-002,2026-06-27,falha,módulos de LED apagados,17.0
+OC-0179,PMV-002,2026-06-27,manutencao_corretiva,reparo após falha,17.0
+OC-0180,CBX-002,2026-06-28,falha,sem tom de chamada,24.5
+OC-0181,SAT-002,2026-06-28,inspecao,sem anomalias,1.0
+OC-0182,CBX-002,2026-06-29,manutencao_corretiva,reparo após falha,24.5
+OC-0183,PMV-002,2026-06-29,falha,falha de comunicação com o CCO,21.5
+OC-0184,PMV-002,2026-06-29,manutencao_corretiva,reparo após falha,21.5
+OC-0185,CBX-002,2026-07-01,falha,bateria com carga baixa,27.5
+OC-0186,CBX-002,2026-07-02,manutencao_corretiva,reparo após falha,27.5
+OC-0187,CFTV-005,2026-07-04,inspecao,sem anomalias,1.0
+OC-0188,PMV-001,2026-07-04,manutencao_preventiva,revisão programada,2.0
+OC-0189,SAT-001,2026-07-05,manutencao_preventiva,revisão programada,2.0
+OC-0190,CFTV-003,2026-07-08,inspecao,sem anomalias,1.0
+OC-0191,PMV-002,2026-07-08,falha,falha de comunicação com o CCO,30.0
+OC-0192,CBX-003,2026-07-09,inspecao,sem anomalias,1.0
+OC-0193,PMV-002,2026-07-09,falha,mensagem não atualiza,48.5
+OC-0194,PMV-002,2026-07-09,manutencao_corretiva,reparo após falha,30.0
+OC-0195,CBX-002,2026-07-10,falha,painel solar sem geração,35.5
+OC-0196,PMV-001,2026-07-10,inspecao,sem anomalias,1.0
+OC-0197,CBX-002,2026-07-11,manutencao_corretiva,reparo após falha,35.5
+OC-0198,PMV-002,2026-07-11,manutencao_corretiva,reparo após falha,48.5
+OC-0199,SAT-003,2026-07-11,inspecao,sem anomalias,1.0
+OC-0200,CFTV-001,2026-07-12,inspecao,sem anomalias,1.0
+OC-0201,CFTV-004,2026-07-12,falha,falha de comunicação com o CCO,49.0
+OC-0202,SCA-002,2026-07-13,falha,falha no registrador de dados,12.5
+OC-0203,SCA-002,2026-07-13,manutencao_corretiva,reparo após falha,12.5
+OC-0204,CFTV-004,2026-07-14,manutencao_corretiva,reparo após falha,49.0
+OC-0205,CFTV-003,2026-07-15,manutencao_preventiva,revisão programada,2.0
+OC-0206,CBX-001,2026-07-16,falha,bateria com carga baixa,13.5
+OC-0207,CBX-001,2026-07-16,manutencao_corretiva,reparo após falha,13.5
+OC-0208,SCA-003,2026-07-16,falha,sensor de visibilidade sujo,1.5
+OC-0209,SCA-003,2026-07-16,manutencao_corretiva,reparo após falha,1.5
+OC-0210,CFTV-004,2026-07-18,falha,falha na fonte de alimentação,36.5
+OC-0211,CFTV-004,2026-07-19,manutencao_corretiva,reparo após falha,36.5
+OC-0212,CBX-001,2026-07-21,falha,sem tom de chamada,14.0
+OC-0213,CBX-001,2026-07-21,manutencao_corretiva,reparo após falha,14.0
+OC-0214,CFTV-002,2026-07-21,falha,perda do sinal de vídeo,14.5
+OC-0215,CFTV-002,2026-07-21,falha,perda do sinal de vídeo,11.0
+OC-0216,CFTV-002,2026-07-21,manutencao_corretiva,reparo após falha,14.5
+OC-0217,CFTV-002,2026-07-21,manutencao_corretiva,reparo após falha,11.0
+OC-0218,CFTV-004,2026-07-22,falha,imagem degradada (lente suja ou fora de foco),44.0
+OC-0219,CFTV-004,2026-07-23,manutencao_corretiva,reparo após falha,44.0
+OC-0220,SCA-003,2026-07-26,manutencao_preventiva,revisão programada,2.0
+OC-0221,SCA-001,2026-07-27,inspecao,sem anomalias,1.0
+OC-0222,SCA-002,2026-07-27,inspecao,desgaste observado,1.0
+OC-0223,PMV-003,2026-07-28,falha,falha na fonte de alimentação,15.0
+OC-0224,PMV-003,2026-07-28,manutencao_corretiva,reparo após falha,15.0
+OC-0225,SCA-001,2026-07-28,manutencao_preventiva,revisão programada,2.0
+OC-0226,PMV-002,2026-07-30,falha,falha na fonte de alimentação,37.5
+OC-0227,PMV-002,2026-07-31,falha,módulos de LED apagados,20.5
+OC-0228,PMV-002,2026-07-31,manutencao_corretiva,reparo após falha,37.5
+OC-0229,PMV-002,2026-07-31,manutencao_corretiva,reparo após falha,20.5
+OC-0230,CBX-003,2026-08-02,manutencao_preventiva,revisão programada,2.0
+OC-0231,SCA-003,2026-08-02,inspecao,sem anomalias,1.0
+OC-0232,PMV-004,2026-08-03,manutencao_preventiva,revisão programada,2.0
+OC-0233,CFTV-004,2026-08-05,falha,falha na fonte de alimentação,48.5
+OC-0234,CFTV-004,2026-08-05,inspecao,reparo recomendado,1.0
+OC-0235,CFTV-005,2026-08-05,manutencao_preventiva,revisão programada,2.0
+OC-0236,PMV-002,2026-08-06,falha,falha de comunicação com o CCO,25.0
+OC-0237,CFTV-004,2026-08-07,manutencao_corretiva,reparo após falha,48.5
+OC-0238,PMV-002,2026-08-07,manutencao_corretiva,reparo após falha,25.0
+OC-0239,PMV-004,2026-08-07,inspecao,sem anomalias,1.0
+OC-0240,SCA-002,2026-08-08,falha,falha no registrador de dados,15.5
+OC-0241,SCA-002,2026-08-08,manutencao_corretiva,reparo após falha,15.5
+OC-0242,CBX-002,2026-08-09,falha,bateria com carga baixa,30.0
+OC-0243,CBX-002,2026-08-10,manutencao_corretiva,reparo após falha,30.0
+OC-0244,PMV-003,2026-08-11,falha,módulos de LED apagados,12.0
+OC-0245,PMV-003,2026-08-11,manutencao_corretiva,reparo após falha,12.0
+OC-0246,CBX-002,2026-08-13,inspecao,substituição recomendada,1.0
+OC-0247,CFTV-002,2026-08-15,inspecao,desgaste observado,1.0
+OC-0248,CFTV-004,2026-08-15,falha,falha de comunicação com o CCO,41.0
+OC-0249,CFTV-004,2026-08-16,manutencao_corretiva,reparo após falha,41.0
+OC-0250,CBX-002,2026-08-19,falha,sem tom de chamada,27.0
+OC-0251,SAT-002,2026-08-19,falha,laço indutivo sem leitura,15.5
+OC-0252,SAT-002,2026-08-19,manutencao_corretiva,reparo após falha,15.5
+OC-0253,SCA-001,2026-08-19,falha,anemômetro travado,4.0
+OC-0254,SCA-001,2026-08-19,manutencao_corretiva,reparo após falha,4.0
+OC-0255,CBX-002,2026-08-20,manutencao_corretiva,reparo após falha,27.0
+OC-0256,SCA-002,2026-08-26,falha,falha no registrador de dados,10.5
+OC-0257,SCA-002,2026-08-26,manutencao_corretiva,reparo após falha,10.5
+OC-0258,SAT-001,2026-08-30,inspecao,sem anomalias,1.0
+OC-0259,PMV-002,2026-08-31,inspecao,reparo recomendado,1.0
+OC-0260,PMV-002,2026-09-02,falha,módulos de LED apagados,50.5
+OC-0261,PMV-002,2026-09-03,falha,mensagem não atualiza,40.5
+OC-0262,CFTV-004,2026-09-04,falha,imagem degradada (lente suja ou fora de foco),45.5
+OC-0263,CFTV-004,2026-09-04,falha,falha de comunicação com o CCO,24.5
+OC-0264,PMV-002,2026-09-04,manutencao_corretiva,reparo após falha,40.5
+OC-0265,PMV-002,2026-09-04,manutencao_corretiva,reparo após falha,50.5
+OC-0266,CFTV-004,2026-09-05,manutencao_corretiva,reparo após falha,45.5
+OC-0267,CFTV-004,2026-09-05,manutencao_corretiva,reparo após falha,24.5
+OC-0268,CFTV-004,2026-09-07,falha,falha de comunicação com o CCO,51.0
+OC-0269,CBX-001,2026-09-09,falha,painel solar sem geração,18.0
+OC-0270,CBX-001,2026-09-09,manutencao_corretiva,reparo após falha,18.0
+OC-0271,CFTV-004,2026-09-09,manutencao_corretiva,reparo após falha,51.0
+OC-0272,PMV-002,2026-09-13,falha,mensagem não atualiza,18.5
+OC-0273,PMV-002,2026-09-13,manutencao_corretiva,reparo após falha,18.5
+OC-0274,SAT-002,2026-09-15,falha,falha de comunicação com o CCO,10.0
+OC-0275,SAT-002,2026-09-15,manutencao_corretiva,reparo após falha,10.0
+OC-0276,SAT-002,2026-09-17,falha,falha de comunicação com o CCO,6.0
+OC-0277,SAT-002,2026-09-17,manutencao_corretiva,reparo após falha,6.0
+OC-0278,PMV-002,2026-09-18,falha,falha na fonte de alimentação,23.0
+OC-0279,PMV-002,2026-09-18,manutencao_corretiva,reparo após falha,23.0
+OC-0280,SAT-002,2026-09-18,manutencao_preventiva,revisão programada,2.0
+OC-0281,SCA-002,2026-09-18,manutencao_preventiva,revisão programada,2.0
+OC-0282,CBX-001,2026-09-19,inspecao,reparo recomendado,1.0
+OC-0283,PMV-003,2026-09-20,inspecao,reparo recomendado,1.0
+OC-0284,CFTV-004,2026-09-23,falha,falha na fonte de alimentação,43.0
+OC-0285,CBX-002,2026-09-24,falha,painel solar sem geração,19.5
+OC-0286,CBX-002,2026-09-24,manutencao_corretiva,reparo após falha,19.5
+OC-0287,CFTV-004,2026-09-24,manutencao_corretiva,reparo após falha,43.0
+OC-0288,PMV-002,2026-09-24,falha,módulos de LED apagados,38.5
+OC-0289,PMV-002,2026-09-25,falha,módulos de LED apagados,38.5
+OC-0290,PMV-002,2026-09-25,manutencao_corretiva,reparo após falha,38.5
+OC-0291,PMV-002,2026-09-26,manutencao_corretiva,reparo após falha,38.5
+OC-0292,SAT-002,2026-09-28,inspecao,desgaste observado,1.0
+OC-0293,CFTV-004,2026-09-29,falha,falha na fonte de alimentação,26.0
+OC-0294,CFTV-004,2026-09-30,manutencao_corretiva,reparo após falha,26.0
+OC-0295,CFTV-003,2026-10-03,inspecao,sem anomalias,1.0
+OC-0296,SCA-001,2026-10-03,inspecao,sem anomalias,1.0
+OC-0297,PMV-003,2026-10-04,falha,falha de comunicação com o CCO,17.0
+OC-0298,PMV-003,2026-10-04,manutencao_corretiva,reparo após falha,17.0
+OC-0299,CBX-002,2026-10-07,falha,sem tom de chamada,47.0
+OC-0300,CFTV-005,2026-10-07,inspecao,sem anomalias,1.0
+OC-0301,CBX-002,2026-10-08,manutencao_corretiva,reparo após falha,47.0
+OC-0302,SCA-002,2026-10-08,inspecao,reparo recomendado,1.0
+OC-0303,CBX-001,2026-10-09,manutencao_preventiva,revisão programada,2.0
+OC-0304,CFTV-002,2026-10-10,manutencao_preventiva,revisão programada,2.0
+OC-0305,PMV-003,2026-10-10,falha,módulos de LED apagados,8.0
+OC-0306,PMV-003,2026-10-10,manutencao_corretiva,reparo após falha,8.0
+OC-0307,CBX-003,2026-10-11,inspecao,sem anomalias,1.0
+OC-0308,CFTV-001,2026-10-11,manutencao_preventiva,revisão programada,2.0
+OC-0309,PMV-003,2026-10-11,manutencao_preventiva,revisão programada,2.0
+OC-0310,PMV-002,2026-10-12,falha,módulos de LED apagados,22.5
+OC-0311,PMV-002,2026-10-12,manutencao_corretiva,reparo após falha,22.5
+OC-0312,SAT-002,2026-10-12,falha,contagem de veículos inconsistente,13.0
+OC-0313,SAT-002,2026-10-12,manutencao_corretiva,reparo após falha,13.0
+OC-0314,SCA-002,2026-10-26,falha,anemômetro travado,19.0
+OC-0315,SCA-002,2026-10-26,manutencao_corretiva,reparo após falha,19.0
+OC-0316,PMV-001,2026-10-27,inspecao,sem anomalias,1.0
+OC-0317,SAT-003,2026-10-28,inspecao,sem anomalias,1.0
+OC-0318,CFTV-001,2026-10-30,inspecao,sem anomalias,1.0
+OC-0319,CFTV-004,2026-10-30,falha,perda do sinal de vídeo,36.5
+OC-0320,SAT-003,2026-10-30,manutencao_preventiva,revisão programada,2.0
+OC-0321,CFTV-004,2026-10-31,manutencao_corretiva,reparo após falha,36.5
+OC-0322,SAT-002,2026-11-01,falha,falha de comunicação com o CCO,11.5
+OC-0323,SAT-002,2026-11-01,manutencao_corretiva,reparo após falha,11.5
+OC-0324,SAT-001,2026-11-03,inspecao,sem anomalias,1.0
+OC-0325,CFTV-002,2026-11-04,falha,imagem degradada (lente suja ou fora de foco),16.5
+OC-0326,CFTV-002,2026-11-04,manutencao_corretiva,reparo após falha,16.5
+OC-0327,CBX-001,2026-11-06,falha,sem tom de chamada,8.0
+OC-0328,CBX-001,2026-11-06,manutencao_corretiva,reparo após falha,8.0
+OC-0329,PMV-002,2026-11-06,inspecao,reparo recomendado,1.0
+OC-0330,SCA-002,2026-11-06,falha,anemômetro travado,14.0
+OC-0331,SCA-002,2026-11-06,manutencao_corretiva,reparo após falha,14.0
+OC-0332,CFTV-004,2026-11-07,falha,falha de comunicação com o CCO,51.0
+OC-0333,PMV-002,2026-11-07,falha,falha de comunicação com o CCO,39.5
+OC-0334,CBX-002,2026-11-08,falha,painel solar sem geração,29.5
+OC-0335,CFTV-002,2026-11-08,falha,perda do sinal de vídeo,7.5
+OC-0336,CFTV-002,2026-11-08,manutencao_corretiva,reparo após falha,7.5
+OC-0337,CFTV-003,2026-11-08,falha,falha na fonte de alimentação,3.5
+OC-0338,CFTV-003,2026-11-08,manutencao_corretiva,reparo após falha,3.5
+OC-0339,PMV-002,2026-11-08,manutencao_corretiva,reparo após falha,39.5
+OC-0340,CBX-002,2026-11-09,manutencao_corretiva,reparo após falha,29.5
+OC-0341,CFTV-004,2026-11-09,manutencao_corretiva,reparo após falha,51.0
+OC-0342,SAT-002,2026-11-09,falha,contagem de veículos inconsistente,8.0
+OC-0343,SAT-002,2026-11-09,manutencao_corretiva,reparo após falha,8.0
+OC-0344,PMV-003,2026-11-10,falha,falha na fonte de alimentação,19.5
+OC-0345,PMV-003,2026-11-10,manutencao_corretiva,reparo após falha,19.5
+OC-0346,CFTV-002,2026-11-11,falha,perda do sinal de vídeo,18.0
+OC-0347,CFTV-002,2026-11-11,manutencao_corretiva,reparo após falha,18.0
+OC-0348,CFTV-004,2026-11-13,inspecao,substituição recomendada,1.0
+OC-0349,CFTV-002,2026-11-14,inspecao,desgaste observado,1.0
+OC-0350,PMV-004,2026-11-14,inspecao,sem anomalias,1.0
+OC-0351,CBX-002,2026-11-16,inspecao,substituição recomendada,1.0
+OC-0352,PMV-002,2026-11-16,falha,módulos de LED apagados,47.5
+OC-0353,PMV-002,2026-11-17,falha,falha na fonte de alimentação,37.0
+OC-0354,PMV-002,2026-11-17,manutencao_corretiva,reparo após falha,47.5
+OC-0355,PMV-002,2026-11-18,manutencao_corretiva,reparo após falha,37.0
+OC-0356,PMV-002,2026-11-20,falha,módulos de LED apagados,54.0
+OC-0357,SAT-002,2026-11-21,falha,contagem de veículos inconsistente,21.0
+OC-0358,SAT-002,2026-11-21,manutencao_corretiva,reparo após falha,21.0
+OC-0359,PMV-002,2026-11-22,manutencao_corretiva,reparo após falha,54.0
+OC-0360,PMV-002,2026-11-23,falha,falha de comunicação com o CCO,45.0
+OC-0361,SCA-003,2026-11-23,inspecao,sem anomalias,1.0
+OC-0362,PMV-002,2026-11-24,falha,falha de comunicação com o CCO,55.0
+OC-0363,PMV-002,2026-11-24,manutencao_corretiva,reparo após falha,45.0
+OC-0364,CBX-001,2026-11-25,falha,painel solar sem geração,17.0
+OC-0365,CBX-001,2026-11-25,manutencao_corretiva,reparo após falha,17.0
+OC-0366,CBX-001,2026-11-26,falha,sem tom de chamada,11.5
+OC-0367,CBX-001,2026-11-26,manutencao_corretiva,reparo após falha,11.5
+OC-0368,PMV-002,2026-11-26,falha,"painel apagado, aguardando peça",120.0
+OC-0369,PMV-002,2026-11-26,manutencao_corretiva,reparo após falha,55.0
+OC-0370,SAT-002,2026-11-27,falha,laço indutivo sem leitura,8.0
+OC-0371,SAT-002,2026-11-27,manutencao_corretiva,reparo após falha,8.0
+OC-0372,CFTV-002,2026-11-30,falha,falha na fonte de alimentação,12.5
+OC-0373,CFTV-002,2026-11-30,manutencao_corretiva,reparo após falha,12.5

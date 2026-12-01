@@ -1,0 +1,19 @@
+ativo_id,tipo,rodovia,km,sentido,local,latitude,longitude,data_instalacao,criticidade,estado_operacional,cenario_simulado
+CFTV-001,CFTV,SP-348,23,norte,trecho urbano de tráfego intenso,-23.43625,-46.79375,2019-03-11,alta,operando,normal
+CFTV-002,CFTV,SP-348,48,sul,"serra, sujeito a neblina",-23.27688,-46.90313,2017-08-02,alta,operando com restrição,degradacao
+CFTV-003,CFTV,SP-330,62,norte,trecho rural,-23.15618,-46.94629,2021-05-20,baixa,operando,normal
+CFTV-004,CFTV,SP-330,26,sul,acesso a marginal,-23.39888,-46.80067,2016-11-07,média,operando,critico
+CFTV-005,CFTV,SP-348,95,norte,praça de pedágio,-22.97725,-47.10875,2020-02-17,média,operando,normal
+PMV-001,PMV,SP-348,30,norte,antes de saída para rota alternativa,-23.39163,-46.82438,2018-06-25,alta,operando,normal
+PMV-002,PMV,SP-348,52,sul,"serra, sujeito a neblina",-23.25137,-46.92063,2015-09-14,alta,fora de operação,critico
+PMV-003,PMV,SP-330,38,norte,trecho urbano,-23.31798,-46.84921,2019-10-01,média,operando,degradacao
+PMV-004,PMV,SP-330,88,sul,trecho rural,-22.9809,-47.05146,2022-01-12,baixa,operando,normal
+SAT-001,SAT,SP-348,40,norte,trecho de tráfego intenso,-23.32787,-46.86812,2018-04-09,média,operando,normal
+SAT-002,SAT,SP-330,55,sul,trecho rural,-23.20337,-46.91798,2016-07-18,baixa,operando com restrição,degradacao
+SAT-003,SAT,SP-348,120,norte,trecho rural,-22.81788,-47.21813,2021-09-06,baixa,operando,normal
+SCA-001,SCA,SP-348,50,sul,"serra, sujeito a neblina",-23.26412,-46.91188,2017-12-04,alta,operando,normal
+SCA-002,SCA,SP-330,72,norte,baixada sujeita a alagamento,-23.08876,-46.98674,2018-02-26,média,operando,degradacao
+SCA-003,SCA,SP-348,150,sul,trecho rural,-22.62663,-47.34938,2020-08-10,baixa,operando,normal
+CBX-001,Callbox,SP-348,49,sul,"serra, sem sinal de celular",-23.2705,-46.9075,2016-05-23,alta,operando com restrição,degradacao
+CBX-002,Callbox,SP-330,80,norte,trecho rural,-23.03483,-47.0191,2014-10-13,baixa,operando,critico
+CBX-003,Callbox,SP-348,110,norte,trecho rural,-22.88162,-47.17438,2019-07-29,média,operando,normal
